@@ -35,14 +35,14 @@ Uygulamanın daha hızlı çalışabilmesi ve bazı bilgilerin internet bağlant
 
 Bu bölümdeki bilgiler, cihazınızda saklanan bilgilerden farklıdır. Uygulama bunları içerik gösterebilmek için ilgili hizmete gönderir. Bu isteklerde hesap bilgileriniz, adınız, e-posta adresiniz veya kişisel puanlarınız gönderilmez.
 
-**The Movie Database (TMDB):**
+**The Movie Database(TMDB):[TMDB gizlilik politikası] (https://www.themoviedb.org/privacy-policy)
 
 - Arama kutusuna yazdığınız metin. Sonuç bulunabilmesi için metin Türkçe ve İngilizce aramada, ayrıca Türkçe harfleri sadeleştirilmiş biçimiyle gönderilebilir. Yazarken öneri göstermek için de gönderilir.
 - Görüntülediğiniz dizilerin ve kişilerin TMDB kimlikleri.
 - Listenizdeki dizilerin kimlikleri (bölüm takvimi, puanlar ve öneriler için) ile izlediğiniz bölümlerin ait olduğu sezonlar (profil istatistikleri için). Bu nedenle listenizin ve izleme geçmişinizin bir kısmı, gönderilen istekler üzerinden TMDB tarafından görülebilir.
 - Afiş, logo ve fotoğraf istekleri.
 
-**Wikidata (Wikimedia Vakfı):**
+**Wikidata (Wikimedia Vakfı):[Wikimedia Vakfı gizlilik politikası] (https://foundation.wikimedia.org/wiki/Privacy_Policy)
 
 - Dizilerin, kişilerin ve ülkelerin Wikidata kimlikleri. Bu istekler, Rotten Tomatoes ve Metacritic sayfa bağlantılarını doğrulamak ve kişilerin uyruk bilgisini göstermek için yapılır.
 - Uygulama Wikidata isteklerinde çerez göndermez ve saklamaz.
