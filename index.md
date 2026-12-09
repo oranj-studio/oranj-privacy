@@ -86,7 +86,8 @@ iOS ayrıca uygulama değiştiricide göstermek ve uygulamaya geri dönülürken
 ## 7. Bilgilerinizi silme
 
 - Bir diziyi listenizden çıkarabilir, bir puanı dizi sayfasından silebilir, profil adınızı değiştirebilir ve profil fotoğrafınızı kaldırabilirsiniz.
-- Bölüm işaretlerini, ilgili dizi listenizdeyken kaldırabilirsiniz.
+  
+- Listenizde olmayan bir dizinin herhangi bir bölümünü izlendi olarak işaretlerseniz dizi listenize otomatik olarak eklenir ve İzleniyor durumuna geçer (yayınlanmış bölümlerin tamamını işaretlediyseniz Tamamlandı). Bölüm işaretlerini daha sonra dilediğiniz zaman kaldırabilirsiniz.
 - Bir diziyi listenizden çıkarmak, o diziye ait izleme geçmişini ve puanı silmez. Bunlar cihazınızda kalır.
 
 **Tüm Verilerimi Sil**
