@@ -23,7 +23,7 @@ Uygulamada reklam, kullanım analizi veya kullanıcı takibi yoktur; üçüncü 
 - Dizilere verdiğiniz kişisel puanlar ve puanlama tarihleri.
 - Profil adınız ve isteğe bağlı olarak seçtiğiniz profil fotoğrafı.
 
-Profil fotoğrafı iOS'un fotoğraf seçicisiyle seçilir. Uygulama fotoğraf arşivinizin tamamına erişim istemez; yalnızca seçtiğiniz görseli alır ve küçültülmüş bir kopyasını oluşturarak saklar. Fotoğraflar uygulamanızdaki orijinal fotoğraf değişmez.
+Profil fotoğrafı iOS'un fotoğraf seçicisiyle seçilir. Uygulama fotoğraf arşivinizin tamamına erişim istemez; yalnızca seçtiğiniz görseli alır ve küçültülmüş bir kopyasını oluşturarak saklar. Fotoğraflar uygulamasındaki orijinal fotoğraf değişmez.
 
 Kayıtlarınız okunamaz hâle gelirse (örneğin bir hata nedeniyle bozulursa) veri kaybını önlemek için cihazınızda bu kayıtların bir kurtarma kopyası tutulabilir.
 
@@ -40,6 +40,7 @@ Bu bölümdeki bilgiler, cihazınızda saklanan bilgilerden farklıdır. Uygulam
 - Arama kutusuna yazdığınız metin. Sonuç bulunabilmesi için metin Türkçe ve İngilizce aramada, ayrıca Türkçe harfleri sadeleştirilmiş biçimiyle gönderilebilir. Yazarken öneri göstermek için de gönderilir.
 - Görüntülediğiniz dizilerin ve kişilerin TMDB kimlikleri.
 - Listenizdeki dizilerin kimlikleri (bölüm takvimi, puanlar ve öneriler için) ile izlediğiniz bölümlerin ait olduğu sezonlar (profil istatistikleri için). Bu nedenle listenizin ve izleme geçmişinizin bir kısmı, gönderilen istekler üzerinden TMDB tarafından görülebilir.
+- Öneriler için seçilen dizilerin kimlikleri. "Senin İçin Seçtiklerimiz" önerileri listenizdeki en fazla 5 diziye göre oluşturulur; 7 ve üzeri puan verdiğiniz diziler öncelikli olarak seçilir. Bu dizilerin kimlikleri öneri almak için TMDB'ye gönderilir; verdiğiniz puan değerleri gönderilmez. Ancak hangi dizilere yüksek puan verdiğiniz, bu istekler üzerinden dolaylı olarak anlaşılabilir.
 - Afiş, logo ve fotoğraf istekleri.
 
 **Wikidata (Wikimedia Vakfı):**
@@ -115,7 +116,7 @@ Uygulamayı cihazınızdan kaldırdığınızda iOS, ORANJ'ın o cihazdaki uygul
 
 **Yedekler**
 
-iCloud veya bilgisayar yedeği kullanıyorsanız listeniz, izleme geçmişiniz, puanlarınız ve profil bilgileriniz bu yedeklere dahil olabilir; önbelleklerin bir kısmı yedeklere alınmayabilir. Bir yedeği geri yüklerseniz ya da Uygulamayı bir yedekten yeniden yüklerseniz, o yedekteki ORANJ verileri cihazınıza geri gelebilir. Bu durum, verileri daha önce "Tüm Verilerimi Sil" ile veya Uygulamayı kaldırarak silmiş olsanız da geçerlidir. Yedekler, Apple'ın ve sizin yedekleme ayarlarınıza tabidir.
+iCloud veya bilgisayar yedeği kullanıyorsanız listeniz, izleme geçmişiniz, puanlarınız ve profil bilgileriniz bu yedeklere dahil olabilir. Puan ve bağlantı önbelleği, kişilerin uyruk bilgisi ve Keşfet'teki tür kartlarının afiş adresleri de iOS'un uygulama ayarları alanında (UserDefaults) tutulduğu için yedeklere dahil olabilir; TMDB yanıt önbelleği ve iOS'un sistem ağ önbelleği ise yedeklere alınmaz. Bir yedeği geri yüklerseniz ya da Uygulamayı bir yedekten yeniden yüklerseniz, o yedekteki ORANJ verileri cihazınıza geri gelebilir. Bu durum, verileri daha önce "Tüm Verilerimi Sil" ile veya Uygulamayı kaldırarak silmiş olsanız da geçerlidir. Yedekler, Apple'ın ve sizin yedekleme ayarlarınıza tabidir.
 
 **Talepleriniz**
 
